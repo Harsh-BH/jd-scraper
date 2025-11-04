@@ -1,0 +1,23 @@
+# Example job posting URLs
+# Lines starting with # are comments and will be ignored
+#
+# Add your job posting URLs here (one per line)
+# Supported job boards:
+# - LinkedIn Jobs
+# - Indeed
+# - Glassdoor
+# - Wellfound (AngelList)
+# - Greenhouse, Lever, Workday
+# - Other job boards
+#
+# Usage: python main.py --file example_urls.txt
+
+# LinkedIn example (replace with actual URLs)
+# https://www.linkedin.com/jobs/view/12345
+
+# Indeed example
+# https://www.indeed.com/viewjob?jk=abcdef123456
+
+# Glassdoor example
+# https://www.glassdoor.com/job-listing/software-engineer-company-JV_IC123456_KO0,17_KE18,25.htm
+
